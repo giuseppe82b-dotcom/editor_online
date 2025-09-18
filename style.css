@@ -1,0 +1,108 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.code-editors {
+    flex: 1; /* Takes up 50% of the space */
+    display: flex;
+    flex-direction: column;
+    border-right: 2px solid #333;
+}
+
+.editor-panel {
+    flex: 1; /* Each editor takes up 1/3 of the code-editors section */
+    display: flex;
+    flex-direction: column;
+}
+
+.editor-panel h2 {
+    font-size: 1.2rem;
+    padding: 10px;
+    margin: 0;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ddd;
+}
+
+textarea {
+    flex: 1;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: none;
+    resize: none;
+    font-family: monospace;
+    font-size: 14px;
+    background-color: #2b2b2b;
+    color: #eee;
+}
+
+.live-preview {
+    flex: 1; /* Takes up the other 50% of the space */
+    display: flex;
+    flex-direction: column;
+}
+
+#output-frame {
+    flex: 1;
+    width: 100%;
+    border: none;
+}
+/* Aggiungi questi stili al tuo file style.css */
+
+.editor-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ddd;
+}
+
+.editor-actions button {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #e9e9e9;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.editor-actions button:hover {
+    background-color: #ddd;
+}
+
+/* Stili per i pulsanti di caricamento */
+.editor-panel h2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    padding: 10px;
+    margin: 0;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ddd;
+}
+
+.load-btn {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #e9e9e9;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.load-btn:hover {
+    background-color: #ddd;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Code Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="code-editors">
+            <article class="editor-panel">
+                <h2>HTML
+                    <div class="button-group">
+                        <button class="load-btn" data-editor="html">Carica</button>
+                        <button class="download-btn" data-editor="html">Scarica</button>
+                    </div>
+                </h2>
+                <textarea id="html-code" spellcheck="false"></textarea>
+            </article>
+            <article class="editor-panel">
+                <h2>CSS
+                    <div class="button-group">
+                        <button class="load-btn" data-editor="css">Carica</button>
+                        <button class="download-btn" data-editor="css">Scarica</button>
+                    </div>
+                </h2>
+                <textarea id="css-code" spellcheck="false"></textarea>
+            </article>
+            <article class="editor-panel">
+                <h2>JavaScript
+                    <div class="button-group">
+                        <button class="load-btn" data-editor="js">Carica</button>
+                        <button class="download-btn" data-editor="js">Scarica</button>
+                    </div>
+                </h2>
+                <textarea id="js-code" spellcheck="false"></textarea>
+            </article>
+        </section>
+        <section class="live-preview">
+            <h2>Output</h2>
+            <iframe id="output-frame"></iframe>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
